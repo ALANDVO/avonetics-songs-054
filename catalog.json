@@ -1,0 +1,716 @@
+{
+  "schema": 1,
+  "repository": "alandvo/avonetics-songs-054",
+  "songs": [
+    {
+      "id": "song_20261202_124015_24d0",
+      "title": "Two Hours Ahead",
+      "language": "English",
+      "source": "s_20261202_123730_5a6d36.m4a",
+      "bytes": 2148785,
+      "localMtime": 1796215215.2444859,
+      "file": "songs/4c6d870212ee4f576753e4cb327ddefa7cd88a76e81f8cc0d32afd4061f4b191.m4a",
+      "sha256": "4c6d870212ee4f576753e4cb327ddefa7cd88a76e81f8cc0d32afd4061f4b191"
+    },
+    {
+      "id": "song_20261202_131010_e355",
+      "title": "Porchlight in December",
+      "language": "English",
+      "source": "s_20261202_130741_57b34c.m4a",
+      "bytes": 2132338,
+      "localMtime": 1796217010.0739133,
+      "file": "songs/eb2b52a63ec2eb50861e1575c5649c78b4160e12f49c8a48f4f9d8fb66f8a52d.m4a",
+      "sha256": "eb2b52a63ec2eb50861e1575c5649c78b4160e12f49c8a48f4f9d8fb66f8a52d"
+    },
+    {
+      "id": "song_20261202_133215_cda8",
+      "title": "Two Keys in December",
+      "language": "English",
+      "source": "s_20261202_132742_9d109b.m4a",
+      "bytes": 1907642,
+      "localMtime": 1796218335.3983104,
+      "file": "songs/47ed6f57864142d867130ae3ca0cee137bf81697af39781b46ccd74ddfcc5e5a.m4a",
+      "sha256": "47ed6f57864142d867130ae3ca0cee137bf81697af39781b46ccd74ddfcc5e5a"
+    },
+    {
+      "id": "song_20261202_134009_c12e",
+      "title": "Every Word I Kept",
+      "language": "English",
+      "source": "s_20261202_133737_d8ebf3.m4a",
+      "bytes": 2190246,
+      "localMtime": 1796218809.6949162,
+      "file": "songs/0f4d35ad99782e653f9320cf4b4a3163bb6b81039ee8cfd74f5b2e9ccc16ff11.m4a",
+      "sha256": "0f4d35ad99782e653f9320cf4b4a3163bb6b81039ee8cfd74f5b2e9ccc16ff11"
+    },
+    {
+      "id": "song_20261202_141515_3469",
+      "title": "Lipstick on a Paper Cup",
+      "language": "English",
+      "source": "s_20261202_140747_a068bc.m4a",
+      "bytes": 1821481,
+      "localMtime": 1796220915.736307,
+      "file": "songs/6231c067994163241a5e4895dbbf12a0e5f3bf36bd977faa6eb2cac1cc4bd2a4.m4a",
+      "sha256": "6231c067994163241a5e4895dbbf12a0e5f3bf36bd977faa6eb2cac1cc4bd2a4"
+    },
+    {
+      "id": "song_20261202_143018_1b0b",
+      "title": "Velvet Alibis",
+      "language": "English",
+      "source": "s_20261202_142739_e21447.m4a",
+      "bytes": 1781455,
+      "localMtime": 1796221818.1802845,
+      "file": "songs/9cbd13d05f90065eebc15b32d6b00567d3ff9905eb461efcb35dd7e2eee733f5.m4a",
+      "sha256": "9cbd13d05f90065eebc15b32d6b00567d3ff9905eb461efcb35dd7e2eee733f5"
+    },
+    {
+      "id": "song_20261202_145017_3e45",
+      "title": "The Porch Light's Still On",
+      "language": "English",
+      "source": "s_20261202_144738_95c5bd.m4a",
+      "bytes": 2156611,
+      "localMtime": 1796223017.331797,
+      "file": "songs/71d03002c46feca0b3f128c7498762d033c7a3784dd3d7d75abda3c7aa0d8055.m4a",
+      "sha256": "71d03002c46feca0b3f128c7498762d033c7a3784dd3d7d75abda3c7aa0d8055"
+    },
+    {
+      "id": "song_20261202_151522_7d7c",
+      "title": "Behind on Goodbye",
+      "language": "English",
+      "source": "s_20261202_150735_d79eb5.m4a",
+      "bytes": 2082325,
+      "localMtime": 1796224522.7004952,
+      "file": "songs/8aec33a0cceac50e5cae7c235c01603dcc693e7f22a127c5927dcfd6bd002f9d.m4a",
+      "sha256": "8aec33a0cceac50e5cae7c235c01603dcc693e7f22a127c5927dcfd6bd002f9d"
+    },
+    {
+      "id": "song_20261202_152014_6f35",
+      "title": "The Night You Stopped Calling",
+      "language": "English",
+      "source": "s_20261202_151747_077bec.m4a",
+      "bytes": 2090447,
+      "localMtime": 1796224814.9220269,
+      "file": "songs/77236ad00bb7620dbbcb784c852247a7e09f3d08fdd298fe87d1045a1ae01805.m4a",
+      "sha256": "77236ad00bb7620dbbcb784c852247a7e09f3d08fdd298fe87d1045a1ae01805"
+    },
+    {
+      "id": "song_20261202_153034_2882",
+      "title": "Both Hands Were Shaking",
+      "language": "English",
+      "source": "s_20261202_152738_a77e87.m4a",
+      "bytes": 1847856,
+      "localMtime": 1796225434.5433137,
+      "file": "songs/4bb61f3a102d0a182d4d56c6da40c17838368c7741a986d83375b25799f97af4.m4a",
+      "sha256": "4bb61f3a102d0a182d4d56c6da40c17838368c7741a986d83375b25799f97af4"
+    },
+    {
+      "id": "song_20261202_154517_0d79",
+      "title": "Not Made of Glass",
+      "language": "English",
+      "source": "s_20261202_153734_e30786.m4a",
+      "bytes": 1918130,
+      "localMtime": 1796226316.9242465,
+      "file": "songs/919d095574e57dc7fafd87c59f744ee5f004cc93a10aa1184c030eed44aea455.m4a",
+      "sha256": "919d095574e57dc7fafd87c59f744ee5f004cc93a10aa1184c030eed44aea455"
+    },
+    {
+      "id": "song_20261202_155015_d437",
+      "title": "Cancel Every Plan",
+      "language": "English",
+      "source": "s_20261202_154734_67d401.m4a",
+      "bytes": 2158512,
+      "localMtime": 1796226615.6862004,
+      "file": "songs/1e5d354afc695d284e0b2a1cd2b1e49c3ea04ab7c6cba2705ad4fe79f2fcc2d8.m4a",
+      "sha256": "1e5d354afc695d284e0b2a1cd2b1e49c3ea04ab7c6cba2705ad4fe79f2fcc2d8"
+    },
+    {
+      "id": "song_20261202_160040_5cbb",
+      "title": "December Alibi",
+      "language": "English",
+      "source": "s_20261202_155752_9aa131.m4a",
+      "bytes": 2135306,
+      "localMtime": 1796227240.3193088,
+      "file": "songs/f3a1788fc86dd14c15cd53b2dd5c2dd185d16648b71e14e54e4b38da398b0fc2.m4a",
+      "sha256": "f3a1788fc86dd14c15cd53b2dd5c2dd185d16648b71e14e54e4b38da398b0fc2"
+    },
+    {
+      "id": "song_20261202_161011_ab3b",
+      "title": "Promise Me April",
+      "language": "English",
+      "source": "s_20261202_160733_381e3d.m4a",
+      "bytes": 2007207,
+      "localMtime": 1796227811.7893915,
+      "file": "songs/c6634bcc287ac90cfd93e28db50be10705a76edc5e2a185d166ff0ff5aa2e2ef.m4a",
+      "sha256": "c6634bcc287ac90cfd93e28db50be10705a76edc5e2a185d166ff0ff5aa2e2ef"
+    },
+    {
+      "id": "song_20261202_162018_93a2",
+      "title": "Sunglasses at Noon",
+      "language": "English",
+      "source": "s_20261202_161724_c93de0.m4a",
+      "bytes": 2061459,
+      "localMtime": 1796228418.0326595,
+      "file": "songs/8a0d2c8cf6bbf2aa01ab136f1e3bd090aae8bf84e20c1ae164303f29b4564985.m4a",
+      "sha256": "8a0d2c8cf6bbf2aa01ab136f1e3bd090aae8bf84e20c1ae164303f29b4564985"
+    },
+    {
+      "id": "song_20261202_170317_201e",
+      "title": "Cedar and Candlelight",
+      "language": "English",
+      "source": "s_20261202_165738_196911.m4a",
+      "bytes": 1920298,
+      "localMtime": 1796230997.4391103,
+      "file": "songs/7222618e6f4551fe2d61b4a670f0f39142921e0816eb010274bfef9fc3dc96d1.m4a",
+      "sha256": "7222618e6f4551fe2d61b4a670f0f39142921e0816eb010274bfef9fc3dc96d1"
+    },
+    {
+      "id": "song_20261202_171015_0f43",
+      "title": "Half a Beat Behind",
+      "language": "English",
+      "source": "s_20261202_170737_a7e450.m4a",
+      "bytes": 2048462,
+      "localMtime": 1796231415.6182787,
+      "file": "songs/9efdd20f0d1470920e845f7333140b0beb728067cad3bb3f6b1c74bf66474510.m4a",
+      "sha256": "9efdd20f0d1470920e845f7333140b0beb728067cad3bb3f6b1c74bf66474510"
+    },
+    {
+      "id": "song_20261202_173311_69b6",
+      "title": "Let You Have the Room",
+      "language": "English",
+      "source": "s_20261202_172732_70d9f9.m4a",
+      "bytes": 1939747,
+      "localMtime": 1796232791.5014262,
+      "file": "songs/5747945faa7ec7e9b38d5b98d580b1aba4886bdb609804f4dcbe9caabcbd81d0.m4a",
+      "sha256": "5747945faa7ec7e9b38d5b98d580b1aba4886bdb609804f4dcbe9caabcbd81d0"
+    },
+    {
+      "id": "song_20261202_180316_334e",
+      "title": "Name on the Lease",
+      "language": "English",
+      "source": "s_20261202_175733_08db70.m4a",
+      "bytes": 1996135,
+      "localMtime": 1796234596.2858777,
+      "file": "songs/e684d06dfe0471a59a918e2f5c0f271ebef7c7726050afefe9a5352de7886ec4.m4a",
+      "sha256": "e684d06dfe0471a59a918e2f5c0f271ebef7c7726050afefe9a5352de7886ec4"
+    },
+    {
+      "id": "song_20261202_182026_43a7",
+      "title": "Keep the Postcard",
+      "language": "English",
+      "source": "s_20261202_181735_ff3d2f.m4a",
+      "bytes": 2034612,
+      "localMtime": 1796235625.9786155,
+      "file": "songs/a1e51ce51c137745fdc8dd73f8a0d48f72a2f3f1263679002e3d571914a94afc.m4a",
+      "sha256": "a1e51ce51c137745fdc8dd73f8a0d48f72a2f3f1263679002e3d571914a94afc"
+    },
+    {
+      "id": "song_20261202_183022_ad4d",
+      "title": "Seventy-Two Degrees",
+      "language": "English",
+      "source": "s_20261202_182729_43750b.m4a",
+      "bytes": 1941300,
+      "localMtime": 1796236222.8236423,
+      "file": "songs/a7087e514257ff22f4deca9ed28b33925426ab2a6c2e58c1722c0143b5446941.m4a",
+      "sha256": "a7087e514257ff22f4deca9ed28b33925426ab2a6c2e58c1722c0143b5446941"
+    },
+    {
+      "id": "song_20261202_184110_5768",
+      "title": "Slip Out The Side Door",
+      "language": "English",
+      "source": "s_20261202_183731_90f290.m4a",
+      "bytes": 1917725,
+      "localMtime": 1796236870.5586338,
+      "file": "songs/d781d830dd990cfc0568c567a0510659f41ab1481a2c83001670f1b4af64c25b.m4a",
+      "sha256": "d781d830dd990cfc0568c567a0510659f41ab1481a2c83001670f1b4af64c25b"
+    },
+    {
+      "id": "song_20261202_190100_08a3",
+      "title": "Don't Put Me on Your Wish List",
+      "language": "English",
+      "source": "s_20261202_185727_949b72.m4a",
+      "bytes": 2061681,
+      "localMtime": 1796238059.2640984,
+      "file": "songs/1f0ed2a0b35e9948cf18ac8019bdc41534ebe200374a8647f172c0288e4f120d.m4a",
+      "sha256": "1f0ed2a0b35e9948cf18ac8019bdc41534ebe200374a8647f172c0288e4f120d"
+    },
+    {
+      "id": "song_20261202_191018_e4d1",
+      "title": "Skyline to Myself",
+      "language": "English",
+      "source": "s_20261202_190738_85f8ed.m4a",
+      "bytes": 2122869,
+      "localMtime": 1796238617.9173431,
+      "file": "songs/bcbf4d91de34d532d21b6a82a32a7d8cd235c5000c47d908ffa02d58d04791b4.m4a",
+      "sha256": "bcbf4d91de34d532d21b6a82a32a7d8cd235c5000c47d908ffa02d58d04791b4"
+    },
+    {
+      "id": "song_20261202_192018_5489",
+      "title": "Turn December Gold",
+      "language": "English",
+      "source": "s_20261202_191726_195b26.m4a",
+      "bytes": 1742405,
+      "localMtime": 1796239218.6931524,
+      "file": "songs/67ce282a060550685bc9099612f2d846dd8902e754c573063d2f919fe23aefed.m4a",
+      "sha256": "67ce282a060550685bc9099612f2d846dd8902e754c573063d2f919fe23aefed"
+    },
+    {
+      "id": "song_20261202_193028_60dc",
+      "title": "December Overdrive",
+      "language": "English",
+      "source": "s_20261202_192728_1feffa.m4a",
+      "bytes": 1917410,
+      "localMtime": 1796239828.14407,
+      "file": "songs/9bf5895aa20752cce8a18d6bb50bd495b242b719e2a8072e7a6e7d49b43dbee4.m4a",
+      "sha256": "9bf5895aa20752cce8a18d6bb50bd495b242b719e2a8072e7a6e7d49b43dbee4"
+    },
+    {
+      "id": "song_20261202_200115_5658",
+      "title": "Half a Heart Can't Stay",
+      "language": "English",
+      "source": "s_20261202_195736_1a87d8.m4a",
+      "bytes": 1983122,
+      "localMtime": 1796241674.568354,
+      "file": "songs/0e8f6322afb43b185de9b0ee17a6bc875b71cb0e2cfd7acce103b680fdcef33d.m4a",
+      "sha256": "0e8f6322afb43b185de9b0ee17a6bc875b71cb0e2cfd7acce103b680fdcef33d"
+    },
+    {
+      "id": "song_20261202_201717_d0aa",
+      "title": "Velvet Alibi",
+      "language": "English",
+      "source": "s_20261202_200735_145e18.m4a",
+      "bytes": 2049111,
+      "localMtime": 1796242637.0827353,
+      "file": "songs/ad2d684ea39f42b641e4cdcaf4233a833e28018391eb9fa075d2be0bfcf1e6d0.m4a",
+      "sha256": "ad2d684ea39f42b641e4cdcaf4233a833e28018391eb9fa075d2be0bfcf1e6d0"
+    },
+    {
+      "id": "song_20261202_202022_42f6",
+      "title": "Winter Looks Good on Us",
+      "language": "English",
+      "source": "s_20261202_201734_017d3d.m4a",
+      "bytes": 2051944,
+      "localMtime": 1796242822.6498475,
+      "file": "songs/baa8b621486ffcafa9f73a220a33f11043e465ae185391053347e175c8e386f2.m4a",
+      "sha256": "baa8b621486ffcafa9f73a220a33f11043e465ae185391053347e175c8e386f2"
+    },
+    {
+      "id": "song_20261202_204025_aba7",
+      "title": "Glitter in the Sink",
+      "language": "English",
+      "source": "s_20261202_203725_869f03.m4a",
+      "bytes": 2145029,
+      "localMtime": 1796244025.1209142,
+      "file": "songs/5958174a94cdf4930d4a688c7c06115beba6128cf04da6a6fb0a191e5003d1b7.m4a",
+      "sha256": "5958174a94cdf4930d4a688c7c06115beba6128cf04da6a6fb0a191e5003d1b7"
+    },
+    {
+      "id": "song_20261202_205021_782c",
+      "title": "No Free Delivery",
+      "language": "English",
+      "source": "s_20261202_204731_2340bb.m4a",
+      "bytes": 1947311,
+      "localMtime": 1796244620.9407108,
+      "file": "songs/a4002d52127d7cf958374a80d3b8b10ed414743065df1743b14c0b6a60636baf.m4a",
+      "sha256": "a4002d52127d7cf958374a80d3b8b10ed414743065df1743b14c0b6a60636baf"
+    },
+    {
+      "id": "song_20261202_212030_af43",
+      "title": "I Chose the Fall",
+      "language": "English",
+      "source": "s_20261202_211729_f8a413.m4a",
+      "bytes": 1813421,
+      "localMtime": 1796246430.473644,
+      "file": "songs/8537afeb670248e2b1af81d031d0e897e025c5417490873b36c9a7757ebc5621.m4a",
+      "sha256": "8537afeb670248e2b1af81d031d0e897e025c5417490873b36c9a7757ebc5621"
+    },
+    {
+      "id": "song_20261202_213032_bd17",
+      "title": "The Porch Light in December",
+      "language": "English",
+      "source": "s_20261202_212729_5adc69.m4a",
+      "bytes": 2007922,
+      "localMtime": 1796247032.4724195,
+      "file": "songs/0bfcb916cb71a3d5cd0e56af6a36fc4a130020cef1f26074899833777b56732c.m4a",
+      "sha256": "0bfcb916cb71a3d5cd0e56af6a36fc4a130020cef1f26074899833777b56732c"
+    },
+    {
+      "id": "song_20261202_220041_1690",
+      "title": "Borrowed Light",
+      "language": "English",
+      "source": "s_20261202_215735_9d2da2.m4a",
+      "bytes": 2038572,
+      "localMtime": 1796248840.7950673,
+      "file": "songs/fb5f763a950b9c091d25c5fcddae3d0c19b8f2d3319bdcd68fc56f3146059abe.m4a",
+      "sha256": "fb5f763a950b9c091d25c5fcddae3d0c19b8f2d3319bdcd68fc56f3146059abe"
+    },
+    {
+      "id": "song_20261202_222018_a78f",
+      "title": "Two Coats by the Door",
+      "language": "English",
+      "source": "s_20261202_221733_f49df9.m4a",
+      "bytes": 2174644,
+      "localMtime": 1796250018.0796702,
+      "file": "songs/932e8cc3a4d286424acaad1f92d9af7f4d5e0b8b57e1a933b2cdaa7044f54091.m4a",
+      "sha256": "932e8cc3a4d286424acaad1f92d9af7f4d5e0b8b57e1a933b2cdaa7044f54091"
+    },
+    {
+      "id": "song_20261202_223034_dc68",
+      "title": "Tinsel On The Floor",
+      "language": "English",
+      "source": "s_20261202_222731_67401a.m4a",
+      "bytes": 1794926,
+      "localMtime": 1796250634.746379,
+      "file": "songs/207e701e938738e5f3ae47309418111d7ac48ee960f8fec9089d3574505a7502.m4a",
+      "sha256": "207e701e938738e5f3ae47309418111d7ac48ee960f8fec9089d3574505a7502"
+    },
+    {
+      "id": "song_20261202_224016_9cc2",
+      "title": "Don't Love Me Just for December",
+      "language": "English",
+      "source": "s_20261202_223735_102c3f.m4a",
+      "bytes": 1913619,
+      "localMtime": 1796251215.9759297,
+      "file": "songs/6248893ad55b8d132f571c5795a81a35ea8847fcb2c0e6452301b2fe055c96e2.m4a",
+      "sha256": "6248893ad55b8d132f571c5795a81a35ea8847fcb2c0e6452301b2fe055c96e2"
+    },
+    {
+      "id": "song_20261202_230053_3b66",
+      "title": "No Perfect Timing",
+      "language": "English",
+      "source": "s_20261202_225732_4339f7.m4a",
+      "bytes": 2159977,
+      "localMtime": 1796252453.4585114,
+      "file": "songs/09570c23f3a6c9df269f414c12495b1b5c43da25a6060c410f8451cc2773c3d1.m4a",
+      "sha256": "09570c23f3a6c9df269f414c12495b1b5c43da25a6060c410f8451cc2773c3d1"
+    },
+    {
+      "id": "song_20261202_231709_42d8",
+      "title": "Gravedad Cero",
+      "language": "English",
+      "source": "s_20261202_230728_e85a0b.m4a",
+      "bytes": 1884470,
+      "localMtime": 1796253429.5350394,
+      "file": "songs/36452535f3d489158fee18121fd699622ad0292887dddb349c6653ece472e4ce.m4a",
+      "sha256": "36452535f3d489158fee18121fd699622ad0292887dddb349c6653ece472e4ce"
+    },
+    {
+      "id": "song_20261202_232014_6162",
+      "title": "Lights on the Avenue",
+      "language": "English",
+      "source": "s_20261202_231736_fb4bc5.m4a",
+      "bytes": 2044654,
+      "localMtime": 1796253614.5293136,
+      "file": "songs/62efa72f03d240fb27a8c07974526587ea5f24671c48a6776d1677904ebc0b5a.m4a",
+      "sha256": "62efa72f03d240fb27a8c07974526587ea5f24671c48a6776d1677904ebc0b5a"
+    },
+    {
+      "id": "song_20261202_232906_dd8f",
+      "title": "Before the Ink Dries",
+      "language": "English",
+      "source": "s_20261202_232722_49a335.m4a",
+      "bytes": 1781351,
+      "localMtime": 1796254146.058322,
+      "file": "songs/97e572c8e570b351e8899970eaf4223dfa5398bf3153a55be084a9bafcb52b98.m4a",
+      "sha256": "97e572c8e570b351e8899970eaf4223dfa5398bf3153a55be084a9bafcb52b98"
+    },
+    {
+      "id": "song_20261202_234024_a0a1",
+      "title": "Two Sets of Keys",
+      "language": "English",
+      "source": "s_20261202_233730_58e3a0.m4a",
+      "bytes": 2152243,
+      "localMtime": 1796254824.2957065,
+      "file": "songs/425ebcc647677d88604de1bc74ae4247121cc4378299f3b5e2d41b90bdd84a5c.m4a",
+      "sha256": "425ebcc647677d88604de1bc74ae4247121cc4378299f3b5e2d41b90bdd84a5c"
+    },
+    {
+      "id": "song_20261203_000048_8f02",
+      "title": "When the Fever Broke",
+      "language": "English",
+      "source": "s_20261202_235732_6d0c91.m4a",
+      "bytes": 2154396,
+      "localMtime": 1796256048.7547576,
+      "file": "songs/8cda7b2e6ec5a0d562c998da9473971362edb49947a971f0f659fb6091305aeb.m4a",
+      "sha256": "8cda7b2e6ec5a0d562c998da9473971362edb49947a971f0f659fb6091305aeb"
+    },
+    {
+      "id": "song_20261203_004607_46d3",
+      "title": "Off Script",
+      "language": "English",
+      "source": "s_20261203_003728_cbeadd.m4a",
+      "bytes": 1840049,
+      "localMtime": 1796258767.743089,
+      "file": "songs/0be6de03c9c8c15e59b3c1e979932dca4fffe3166b3586151fce49500d932f73.m4a",
+      "sha256": "0be6de03c9c8c15e59b3c1e979932dca4fffe3166b3586151fce49500d932f73"
+    },
+    {
+      "id": "song_20261203_005019_8769",
+      "title": "December Looks Good on Us",
+      "language": "English",
+      "source": "s_20261203_004739_585f5c.m4a",
+      "bytes": 1990759,
+      "localMtime": 1796259019.312524,
+      "file": "songs/e6bb9767dcedeabd0a423997faf7ed0425104a75c2bf0664890fd0f319c2a59d.m4a",
+      "sha256": "e6bb9767dcedeabd0a423997faf7ed0425104a75c2bf0664890fd0f319c2a59d"
+    },
+    {
+      "id": "song_20261203_010102_b72a",
+      "title": "Three Hours Ahead",
+      "language": "English",
+      "source": "s_20261203_005726_86c8b4.m4a",
+      "bytes": 2336632,
+      "localMtime": 1796259661.0571413,
+      "file": "songs/75b99a065c8b1b44792ddd37b78cdc18e0836c79b120042f478a7a23ce893871.m4a",
+      "sha256": "75b99a065c8b1b44792ddd37b78cdc18e0836c79b120042f478a7a23ce893871"
+    },
+    {
+      "id": "song_20261203_012908_6530",
+      "title": "Easy on the Reins",
+      "language": "English",
+      "source": "s_20261203_011725_51468e.m4a",
+      "bytes": 1896109,
+      "localMtime": 1796261348.5360286,
+      "file": "songs/2dbd450dceb08c8108da61a01c6dd29f707a330006c1a9884563fdfd07fdf14c.m4a",
+      "sha256": "2dbd450dceb08c8108da61a01c6dd29f707a330006c1a9884563fdfd07fdf14c"
+    },
+    {
+      "id": "song_20261203_013105_e364",
+      "title": "Always the Ocean",
+      "language": "English",
+      "source": "s_20261203_012726_369d05.m4a",
+      "bytes": 1973169,
+      "localMtime": 1796261465.8975077,
+      "file": "songs/de27da4422fd7764d99e5023e1cfd62eef1cd8a1f864759ecd341ebd58cdf718.m4a",
+      "sha256": "de27da4422fd7764d99e5023e1cfd62eef1cd8a1f864759ecd341ebd58cdf718"
+    },
+    {
+      "id": "song_20261203_014017_2e4f",
+      "title": "Born With Brakes",
+      "language": "English",
+      "source": "s_20261203_013741_47dbe5.m4a",
+      "bytes": 2086469,
+      "localMtime": 1796262017.2501888,
+      "file": "songs/7f4c012eab792ccd8c8bbaf448bbf5021e3502909eb93b83e203196fe5ef84cf.m4a",
+      "sha256": "7f4c012eab792ccd8c8bbaf448bbf5021e3502909eb93b83e203196fe5ef84cf"
+    },
+    {
+      "id": "song_20261203_015030_64b9",
+      "title": "Kitchen Light in December",
+      "language": "English",
+      "source": "s_20261203_014730_801612.m4a",
+      "bytes": 2031651,
+      "localMtime": 1796262629.931382,
+      "file": "songs/1322c62db3bd26ee5fc63eb583a9ef2595419fbdacf5ff2174589634f3fc2d70.m4a",
+      "sha256": "1322c62db3bd26ee5fc63eb583a9ef2595419fbdacf5ff2174589634f3fc2d70"
+    },
+    {
+      "id": "song_20261203_023207_5895",
+      "title": "Second December",
+      "language": "English",
+      "source": "s_20261203_022739_ec62e3.m4a",
+      "bytes": 2047494,
+      "localMtime": 1796265127.8692107,
+      "file": "songs/4d13d151b7c4ba45e07d18d7655478e9bb7022eb896e8faae13b6aa166535ae3.m4a",
+      "sha256": "4d13d151b7c4ba45e07d18d7655478e9bb7022eb896e8faae13b6aa166535ae3"
+    },
+    {
+      "id": "song_20261203_024017_188e",
+      "title": "Keep Your Peace",
+      "language": "English",
+      "source": "s_20261203_023725_5ad2cd.m4a",
+      "bytes": 2026162,
+      "localMtime": 1796265617.4275472,
+      "file": "songs/1696bb82c23c9f90225914ca53428d2c2cfa4a906c5b0c86e0d89e4209d7280d.m4a",
+      "sha256": "1696bb82c23c9f90225914ca53428d2c2cfa4a906c5b0c86e0d89e4209d7280d"
+    },
+    {
+      "id": "song_20261203_025029_3e98",
+      "title": "Running Late on Letting Go",
+      "language": "English",
+      "source": "s_20261203_024744_91923a.m4a",
+      "bytes": 1904337,
+      "localMtime": 1796266229.0297732,
+      "file": "songs/3a4595813779c96326fb1272a1f83fb3909734a8e16038ca49650613cb0a3d5c.m4a",
+      "sha256": "3a4595813779c96326fb1272a1f83fb3909734a8e16038ca49650613cb0a3d5c"
+    },
+    {
+      "id": "song_20261203_030110_8abe",
+      "title": "Seventy-Two Degrees",
+      "language": "English",
+      "source": "s_20261203_025733_b1d9f5.m4a",
+      "bytes": 2140591,
+      "localMtime": 1796266870.4318912,
+      "file": "songs/931dc40fa32672f370f3248357079fca2f13197249fe12978cb77ba26da9f6d9.m4a",
+      "sha256": "931dc40fa32672f370f3248357079fca2f13197249fe12978cb77ba26da9f6d9"
+    },
+    {
+      "id": "song_20261203_031607_caff",
+      "title": "December on the Stereo",
+      "language": "English",
+      "source": "s_20261203_030735_47976b.m4a",
+      "bytes": 1773352,
+      "localMtime": 1796267767.3412397,
+      "file": "songs/b26ea792797db8feb27e5438756acd491cf0afa45e7d39b30c1edb5ade6e8918.m4a",
+      "sha256": "b26ea792797db8feb27e5438756acd491cf0afa45e7d39b30c1edb5ade6e8918"
+    },
+    {
+      "id": "song_20261203_033038_cde5",
+      "title": "Lights On Cedar Street",
+      "language": "English",
+      "source": "s_20261203_032729_9f235c.m4a",
+      "bytes": 2077615,
+      "localMtime": 1796268638.6048944,
+      "file": "songs/5e4f3f126b9c93b00c85f08af23bf4ae68d3f1224e98980160af7c25289df99c.m4a",
+      "sha256": "5e4f3f126b9c93b00c85f08af23bf4ae68d3f1224e98980160af7c25289df99c"
+    },
+    {
+      "id": "song_20261203_040106_2b72",
+      "title": "Keep the Kettle On",
+      "language": "English",
+      "source": "s_20261203_035730_a4117f.m4a",
+      "bytes": 2038881,
+      "localMtime": 1796270465.0940645,
+      "file": "songs/223bda97e64248e545ea9c4c0e2341ba271bb61adeb805bbb31077bb0cd66945.m4a",
+      "sha256": "223bda97e64248e545ea9c4c0e2341ba271bb61adeb805bbb31077bb0cd66945"
+    },
+    {
+      "id": "song_20261203_045025_5c82",
+      "title": "Every Porch Light On",
+      "language": "English",
+      "source": "s_20261203_044732_ca4d6b.m4a",
+      "bytes": 1873250,
+      "localMtime": 1796273424.330054,
+      "file": "songs/b96308e57b622ba576f9fff89a40b3f3c78f4b344dd7477dd6c3510338fed2de.m4a",
+      "sha256": "b96308e57b622ba576f9fff89a40b3f3c78f4b344dd7477dd6c3510338fed2de"
+    },
+    {
+      "id": "song_20261203_050101_73b4",
+      "title": "Cheap Armor",
+      "language": "English",
+      "source": "s_20261203_045730_698699.m4a",
+      "bytes": 2110157,
+      "localMtime": 1796274061.186292,
+      "file": "songs/462bf40de37a973fca1170bc1a00cd1de9b248fee817d50ab31dfc26f17ed909.m4a",
+      "sha256": "462bf40de37a973fca1170bc1a00cd1de9b248fee817d50ab31dfc26f17ed909"
+    },
+    {
+      "id": "song_20261203_051014_1208",
+      "title": "Luz de las Siete",
+      "language": "English",
+      "source": "s_20261203_050725_82f947.m4a",
+      "bytes": 2057080,
+      "localMtime": 1796274614.9168818,
+      "file": "songs/a4e6838b2c81599df66c658263ee5b9b6e223e095380756cda71ce019b8d57d2.m4a",
+      "sha256": "a4e6838b2c81599df66c658263ee5b9b6e223e095380756cda71ce019b8d57d2"
+    },
+    {
+      "id": "song_20261203_053213_933e",
+      "title": "Keep the Porch Light On",
+      "language": "English",
+      "source": "s_20261203_052739_391d6b.m4a",
+      "bytes": 2108963,
+      "localMtime": 1796275933.2218177,
+      "file": "songs/d6cc11998eff8083892241d6ff06b6b82c1f50eecbf51b2cfd2de09118077c2a.m4a",
+      "sha256": "d6cc11998eff8083892241d6ff06b6b82c1f50eecbf51b2cfd2de09118077c2a"
+    },
+    {
+      "id": "song_20261203_054013_ffc4",
+      "title": "Still Out Past Two",
+      "language": "English",
+      "source": "s_20261203_053739_4776fd.m4a",
+      "bytes": 2207076,
+      "localMtime": 1796276413.2409244,
+      "file": "songs/e0d26b8a67e1502a1f777b3a0975152271f7af920ff463410dd817d448ba5659.m4a",
+      "sha256": "e0d26b8a67e1502a1f777b3a0975152271f7af920ff463410dd817d448ba5659"
+    },
+    {
+      "id": "song_20261203_063021_fa6f",
+      "title": "Call It What It Was",
+      "language": "English",
+      "source": "s_20261203_062743_158b0a.m4a",
+      "bytes": 1765770,
+      "localMtime": 1796279421.3512805,
+      "file": "songs/499dfcee60a10ee4d4fcab215d7b7f9cb35bd128a8cb195f142fa11009643049.m4a",
+      "sha256": "499dfcee60a10ee4d4fcab215d7b7f9cb35bd128a8cb195f142fa11009643049"
+    },
+    {
+      "id": "song_20261203_064022_a308",
+      "title": "December Starts With You",
+      "language": "English",
+      "source": "s_20261203_063745_f6a30d.m4a",
+      "bytes": 2057899,
+      "localMtime": 1796280022.670339,
+      "file": "songs/dcdd62696fa7b86b255be4fcfef1657261dc1c5ffc2d68f6390adab36d9c9010.m4a",
+      "sha256": "dcdd62696fa7b86b255be4fcfef1657261dc1c5ffc2d68f6390adab36d9c9010"
+    },
+    {
+      "id": "song_20261203_070124_77fe",
+      "title": "Not This December",
+      "language": "English",
+      "source": "s_20261203_065728_53a6e4.m4a",
+      "bytes": 2022161,
+      "localMtime": 1796281284.3413985,
+      "file": "songs/39c16fb1ba656a2583e5e8e1356bb05c101c1dc94b43a5542cc0aa3a33e23d84.m4a",
+      "sha256": "39c16fb1ba656a2583e5e8e1356bb05c101c1dc94b43a5542cc0aa3a33e23d84"
+    },
+    {
+      "id": "song_20261203_070515_4725",
+      "title": "Before the Pines Come Down",
+      "language": "English",
+      "source": "s_20261203_064733_527334.m4a",
+      "bytes": 1973965,
+      "localMtime": 1796281515.30389,
+      "file": "songs/ad26f82f843b8fcbaec2d22eccb734bf93c4fd2cde265626223963d6837ec378.m4a",
+      "sha256": "ad26f82f843b8fcbaec2d22eccb734bf93c4fd2cde265626223963d6837ec378"
+    },
+    {
+      "id": "song_20261203_072031_17e0",
+      "title": "Champagne at Noon",
+      "language": "English",
+      "source": "s_20261203_071747_144321.m4a",
+      "bytes": 2028293,
+      "localMtime": 1796282430.9139307,
+      "file": "songs/bfb21b5bd14d0dc9bb3a6072325cbf5d2256918c11425d40af94188028547f24.m4a",
+      "sha256": "bfb21b5bd14d0dc9bb3a6072325cbf5d2256918c11425d40af94188028547f24"
+    },
+    {
+      "id": "song_20261203_073017_985d",
+      "title": "Born to Wear White",
+      "language": "English",
+      "source": "s_20261203_072809_639b76.m4a",
+      "bytes": 1935417,
+      "localMtime": 1796283017.1824632,
+      "file": "songs/367c88d9df5b51291c283b4bd709f8ed7dc56cf48894f67ceaf78e9eda45dd8c.m4a",
+      "sha256": "367c88d9df5b51291c283b4bd709f8ed7dc56cf48894f67ceaf78e9eda45dd8c"
+    },
+    {
+      "id": "song_20261203_074009_3106",
+      "title": "Redline Through the Snow",
+      "language": "English",
+      "source": "s_20261203_073803_cb0315.m4a",
+      "bytes": 2152093,
+      "localMtime": 1796283609.097452,
+      "file": "songs/7b08b3b365c1f1fb328766e13ed312e02a098a24a2d053da481bedc5f21bf761.m4a",
+      "sha256": "7b08b3b365c1f1fb328766e13ed312e02a098a24a2d053da481bedc5f21bf761"
+    },
+    {
+      "id": "song_20261203_075009_236b",
+      "title": "December Gold",
+      "language": "English",
+      "source": "s_20261203_074739_eed414.m4a",
+      "bytes": 2094994,
+      "localMtime": 1796284209.0696647,
+      "file": "songs/19f513a3a1c7dfc69f40375deb70243fae166834c8c21eea2cc3a63e8cbf6857.m4a",
+      "sha256": "19f513a3a1c7dfc69f40375deb70243fae166834c8c21eea2cc3a63e8cbf6857"
+    },
+    {
+      "id": "song_20261203_080101_5396",
+      "title": "Red Dirt Gravity",
+      "language": "English",
+      "source": "s_20261203_075810_2c36f0.m4a",
+      "bytes": 1981236,
+      "localMtime": 1796284861.5030468,
+      "file": "songs/e50fc8925524a8b22c53e15d0e1b088ec26c1b2c3175cab96c56237ed7979b62.m4a",
+      "sha256": "e50fc8925524a8b22c53e15d0e1b088ec26c1b2c3175cab96c56237ed7979b62"
+    }
+  ]
+}
